@@ -1,0 +1,7 @@
+{
+  "name": "AD&D - Segunda tentativa",
+  "description": "A comprehensive AD&D 1st Edition character creator with AI-powered advice, name generation, and portrait creation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
